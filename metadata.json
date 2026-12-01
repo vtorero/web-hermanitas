@@ -1,0 +1,6 @@
+{
+  "name": "Ferretería Vulcano - Catálogo y Pedidos WhatsApp",
+  "description": "Sitio web profesional para ferretería con catálogo técnico de productos, pedidos directos por WhatsApp, control de inventario y atención a obras.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
